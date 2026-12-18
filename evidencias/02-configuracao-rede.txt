@@ -1,0 +1,31 @@
+Registro: 2026-12-18 17:46:09 -03:00
+VM kali-linux-2026.3-virtualbox-amd64
+VMState="running"
+intnet1="laboratorio-dio"
+cableconnected1="on"
+nic1="intnet"
+nic2="none"
+nic3="none"
+nic4="none"
+nic5="none"
+nic6="none"
+nic7="none"
+nic8="none"
+VM Metasploitable2-Lab
+VMState="running"
+intnet1="laboratorio-dio"
+cableconnected1="on"
+nic1="intnet"
+nic2="none"
+nic3="none"
+nic4="none"
+nic5="none"
+nic6="none"
+nic7="none"
+nic8="none"
+IP Address:  192.168.77.101
+MAC Address: 08:00:27:57:02:be
+State:       acked
+Issued:      2026-12-18T20:43:57Z (1797626637)
+Expire:      2026-12-18T20:53:57Z (1797627237)
+TTL:         600 sec, currently 467 sec left

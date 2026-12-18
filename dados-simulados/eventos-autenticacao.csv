@@ -1,0 +1,6 @@
+data_hora,usuario,origem,resultado
+2026-01-01T10:00:00,aluno01,origem-laboratorio,falha
+2026-01-01T10:00:05,aluno01,origem-laboratorio,falha
+2026-01-01T10:00:10,aluno01,origem-laboratorio,falha
+2026-01-01T10:00:11,aluno01,origem-laboratorio,bloqueado
+2026-01-01T10:01:00,aluno02,origem-laboratorio,sucesso
